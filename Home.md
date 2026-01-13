@@ -8,4 +8,6 @@
 
 [こちら](Results)
 
-[あなたのいいところ診断のページには、こちらのリンクから飛べます](https://asumafyk.github.io/assessment/assessment.html)
+# あなたのいいところ診断のURL 
+
+[こちらのリンクから飛べます](https://asumafyk.github.io/assessment/assessment.html)
